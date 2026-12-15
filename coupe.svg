@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .rim { animation: roll 630ms linear infinite; }
+      @keyframes roll { to { transform: rotate(360deg); } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="glass" x2=".2" y2="1">
+      <stop stop-color="#136477"/>
+      <stop offset="1" stop-color="#082634"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ff643c"/>
+      <stop offset=".66" stop-color="#f93d1e"/>
+      <stop offset="1" stop-color="#a91618"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="30" fill="#0b1c29"/>
+      <circle r="26" fill="none" stroke="#283b42" stroke-width="2"/>
+      <circle r="20" fill="#faeac4"/>
+      <circle r="16.5" fill="#192d36"/>
+      <circle class="rim" r="12" fill="none" stroke="#d9ae68" stroke-width="9" stroke-dasharray="4.65 4.77"/>
+      <circle r="8" fill="#f3c16e"/>
+      <circle r="4" fill="#172c3c"/>
+    </g>
+  </defs>
+  <ellipse cx="176" cy="122" rx="162" ry="5.5" fill="#071624" opacity=".8"/>
+  <path fill="#081e2a" d="M22 94l12-27 259-15 38 44-27 9H52z"/>
+  <path fill="url(#paint)" stroke="#482029" stroke-width="2.4" d="M12 85l4-29-7-13h36C76 31 109 10 151 7c17-1 48-1 63 5 17 7 38 23 54 32 22 2 50 4 66 13 10 6 13 15 13 26l-4 14-26 3c-1-51-71-52-71 1H111c0-53-71-53-71-3l-22-4z"/>
+  <path fill="#ff9770" d="M18 53l31-8c39-17 74-43 148-36-57-1-85 12-112 32l-31 6zM219 45l51 1 43 6 17 5-64-4z"/>
+  <path fill="url(#glass)" stroke="#ffb479" stroke-width="2.5" d="M85 42c27-24 58-30 93-29 37 0 47 13 72 31z"/>
+  <path fill="#7fbbbd" d="M94 41l26-15 14-5-27 20zM171 15l-29 26h11l28-26zM189 16l-27 25h5l26-25zM208 19l17 8 21 15h-9z"/>
+  <path fill="#0b2934" d="M139 12l9-1-10 34h-11zM202 40l5-12h6l6 12z"/>
+  <path fill="#ff6539" d="M139 14l4-1-9 33h-5z"/>
+  <path fill="#d3221b" d="M67 52h184l-30 8H105zM15 68l24 7-4 16-21-3z"/>
+  <path fill="#ffd691" d="M15 54l58-4 101 2-94 1zM258 56l56 1-50 2z"/>
+  <path fill="#9e1517" d="M111 90h135v11H111zM314 71l31 3v16l-29 2z"/>
+  <path fill="#fff2cb" d="M108 76h143l-3 5H110zM113 84h133l-1 2H114zM12 77l36-1-3 6H12zM316 79l32-2v5l-30 2z"/>
+  <path d="M19 93h21m72 5h132m73 0 31-4" stroke="#13323a" stroke-width="5"/>
+  <path fill="none" stroke="#ff8851" stroke-width="3" d="M37 78c16-34 60-29 75 1M247 74c11-24 51-31 68-1"/>
+  <path d="M140 47l-3 39 5 8h76l8-40-7-8" fill="none" stroke="#b4281a" stroke-width="2"/>
+  <rect x="144" y="55" width="12" height="3" rx="1" fill="#2a2930"/>
+  <circle cx="181" cy="71" r="20.5" fill="#fff5d5"/>
+  <path fill="#0d2f3a" d="M172 60h20l-1 5-12 18h-7l13-18h-14z"/>
+  <path d="M115 57l-4 10m10-10-4 10m10-10-4 10" stroke="#881b1c" stroke-width="3.5"/>
+  <path d="M221 47l-3-7" stroke="#0a2632" stroke-width="4"/>
+  <rect x="209" y="34" width="16" height="9" rx="4" fill="#f6401c"/>
+  <path fill="#122636" d="M6 38h38l4 7H11zM10 58h22l-5 12H9zM8 84h28l-3 7H8zM321 85h31v7h-31z"/>
+  <path fill="#ffac32" d="M11 60h14l-2 6H10z"/>
+  <path fill="#fff4c0" stroke="#8c291a" stroke-width="2" d="M320 58q22-3 26 15h-10z"/>
+  <path fill="#fff4c0" d="M321 88h28v2h-28zM9 85h18v2H9z"/>
+  <use href="#wheel" x="75" y="94"/>
+  <use href="#wheel" x="282" y="94"/>
+</svg>
